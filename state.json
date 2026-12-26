@@ -8113,7 +8113,7 @@
   },
   "00313820-e3c8-4fb3-a6c3-6c0951fa0972": {
     "first_seen": "2026-11-02T05:04:50.599573+00:00",
-    "series": "Candy and Whip",
+    "series": "Carrot and Stick",
     "label": "Cap. 24 — Recuerdos y placer [es-la]",
     "url": "https://mangadex.org/chapter/00313820-e3c8-4fb3-a6c3-6c0951fa0972",
     "date": "2026-11-02T00:02:07+00:00",
@@ -8465,7 +8465,7 @@
   },
   "1fc56ccd-5e16-48c2-9230-29d6ea03887c": {
     "first_seen": "2026-11-23T23:37:45.431043+00:00",
-    "series": "Candy and Whip",
+    "series": "Carrot and Stick",
     "label": "Cap. 25 — Clímax y momento posterior [es-la]",
     "url": "https://mangadex.org/chapter/1fc56ccd-5e16-48c2-9230-29d6ea03887c",
     "date": "2026-11-23T23:01:10+00:00",
@@ -9105,10 +9105,34 @@
   },
   "9f6d92af-9124-40ba-8616-6b408b11988b": {
     "first_seen": "2026-12-26T05:08:56.243110+00:00",
-    "series": "Candy and Whip",
+    "series": "Carrot and Stick",
     "label": "Cap. 1 — Payoff and Punishment [en]",
     "url": "https://mangadex.org/chapter/9f6d92af-9124-40ba-8616-6b408b11988b",
     "date": "2026-12-25T20:29:33+00:00",
+    "source": "MangaDex"
+  },
+  "efdf6de0-51fa-427f-a6de-07bd93a71ec8": {
+    "first_seen": "2026-12-26T17:34:49.000714+00:00",
+    "series": "Mikoto-chan Doesn't Want to Be Hated!",
+    "label": "Cap. 86 [es-la]",
+    "url": "https://mangadex.org/chapter/efdf6de0-51fa-427f-a6de-07bd93a71ec8",
+    "date": "2026-12-26T16:24:55+00:00",
+    "source": "MangaDex"
+  },
+  "153be851-c471-4fce-b97b-02bdda34369a": {
+    "first_seen": "2026-12-26T17:34:49.000714+00:00",
+    "series": "Carrot and Stick",
+    "label": "Cap. 3 — Sweet and Spicy [en]",
+    "url": "https://mangadex.org/chapter/153be851-c471-4fce-b97b-02bdda34369a",
+    "date": "2026-12-26T12:22:10+00:00",
+    "source": "MangaDex"
+  },
+  "a1d237aa-c9f3-4cd5-b822-1184f7af6581": {
+    "first_seen": "2026-12-26T17:34:49.000714+00:00",
+    "series": "Carrot and Stick",
+    "label": "Cap. 2 — Vomit and Embrace [en]",
+    "url": "https://mangadex.org/chapter/a1d237aa-c9f3-4cd5-b822-1184f7af6581",
+    "date": "2026-12-26T11:41:35+00:00",
     "source": "MangaDex"
   }
 }
